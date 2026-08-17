@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c001",
+    "name": "Mina Park",
+    "language": "en",
+    "preferred_staff": "Ava Chen",
+    "visits": [
+      {"service": "haircut", "date": "2026-05-02", "staff": "Ava Chen", "notes": "Wants layers kept long, sensitive scalp"},
+      {"service": "color", "date": "2026-06-14", "staff": "Ava Chen", "notes": "Balayage + gloss, loved the result"},
+      {"service": "color", "date": "2026-07-30", "staff": "Ava Chen", "notes": "Touch-up, asked about a slightly warmer tone next time"}
+    ]
+  },
+  {
+    "id": "c002",
+    "name": "Sato Yuki",
+    "language": "jp",
+    "preferred_staff": "Kenji Watanabe",
+    "visits": [
+      {"service": "facial", "date": "2026-06-01", "staff": "Kenji Watanabe", "notes": "Dry skin, recommended hydrating serum"},
+      {"service": "facial", "date": "2026-06-29", "staff": "Kenji Watanabe", "notes": "Skin improved, wants to keep same routine"}
+    ]
+  },
+  {
+    "id": "c003",
+    "name": "Chen Wei",
+    "language": "zh",
+    "preferred_staff": "Ava Chen",
+    "visits": [
+      {"service": "haircut", "date": "2026-07-10", "staff": "Ava Chen", "notes": "First visit, liked the consultation, a bit price-sensitive"}
+    ]
+  },
+  {
+    "id": "c004",
+    "name": "Emily Tanaka",
+    "language": "en",
+    "preferred_staff": "Kenji Watanabe",
+    "visits": [
+      {"service": "massage", "date": "2026-05-20", "staff": "Kenji Watanabe", "notes": "Lower back tension"},
+      {"service": "massage", "date": "2026-06-17", "staff": "Kenji Watanabe", "notes": "Requested firmer pressure"},
+      {"service": "massage", "date": "2026-07-15", "staff": "Kenji Watanabe", "notes": "Booked as a stress-relief routine, wants monthly"}
+    ]
+  },
+  {
+    "id": "c005",
+    "name": "Lin Yu Ting",
+    "language": "zh",
+    "preferred_staff": "Ava Chen",
+    "visits": [
+      {"service": "nails", "date": "2026-07-20", "staff": "Ava Chen", "notes": "Gel manicure, asked about nail art next time"}
+    ]
+  },
+  {
+    "id": "c006",
+    "name": "Nakamura Hana",
+    "language": "jp",
+    "preferred_staff": "Ava Chen",
+    "visits": [
+      {"service": "color", "date": "2026-04-05", "staff": "Ava Chen", "notes": "First color, went lighter than planned, slightly unsure about it"},
+      {"service": "color", "date": "2026-05-20", "staff": "Ava Chen", "notes": "Corrected to a shade she loved"}
+    ]
+  }
+]
